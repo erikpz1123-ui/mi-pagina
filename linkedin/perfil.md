@@ -519,8 +519,22 @@ Asesor comercial y de atención a clientes con 5+ años de experiencia: Centro d
 
 ---
 
+### Correcciones urgentes en tu Indeed actual (revisado con el conector de Indeed, 30 nov 2026)
+Tu CV de Indeed tiene errores que te pueden descartar en los filtros. Corrígelos en **profile.indeed.com**:
+- **Idiomas mal leídos:** las aptitudes dicen "Nativo Inglés" y "Básico" suelto. Debe quedar **Español: nativo** e **Inglés: básico**. Un reclutador que vea "inglés nativo" te va a llamar para un puesto bilingüe.
+- **Aptitudes pegadas en frases largas** ("Comerciales: venta consultiva, manejo de objeciones…"). Bórralas y captúralas **una por una**: Ventas, Atención al cliente, Venta consultiva, Manejo de objeciones, Retención de clientes, Call center, CRM, Meta Ads, Google Ads, Excel, Canva, Google Analytics, SQL, Liderazgo.
+- **Puestos preferidos:** ahora tienes "Trabajo Remoto, Branding, Personal Trainer, Marketing, Entrenador deportivo". "Trabajo Remoto" no es un puesto, y no aparece nada de ventas ni de atención a clientes. Cámbialos por **Asesor de ventas, Ejecutivo de atención a clientes, Ejecutivo comercial, Representante de servicio al cliente, Entrenador personal**, y marca "Remoto" en las preferencias de ubicación.
+- **Experiencias sin descripción ni fecha de fin:** ADEMEBA (termina en 2024) y Coppel (termina en 2021) aparecen como si siguieran abiertas. Agrega la fecha de fin y pega las viñetas de la sección 3.
+- **Falta Déjate Ver** y **faltan los 2 diplomados**.
+- **Educación:** escribe "Licenciatura en Entrenamiento Deportivo", no solo "Licenciatura".
+- **Bien:** dispuesto a reubicarte (sí) y salario mínimo de MXN 15,000. Si te piden ser más precisos, revisa los rangos de Indeed antes de subirlo.
+- **Para usar en LinkedIn y en tu CV:** en Indeed tienes **Meta Ads y Google Ads**, que no estaban en tu CV. Agrégalos también a las aptitudes de LinkedIn (después de "Marketing digital"), solo si realmente los has usado.
+
+---
+
 ## 12. Pendientes que solo tú puedes resolver
 
+- [ ] Corregir Indeed (idiomas, aptitudes, puestos preferidos y fechas de fin); ver la sección 11.
 - [ ] Confirmar **puesto, fechas y tareas en Déjate Ver**.
 - [ ] Confirmar fechas de **Extreme Gym** (¿2023 o 2025?) y de **ADEMEBA** (¿2019 o 2021?).
 - [ ] Cambiar cada `[X]` por números reales (clientes activos, % de renovación, llamadas por turno, tamaño de grupos, cumplimiento de KPIs).

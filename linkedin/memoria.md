@@ -25,6 +25,12 @@ _Última actualización: 29 nov 2026_
 ## Archivos
 - `linkedin/perfil.md`: titular, "Acerca de", experiencias, aptitudes, educación, foto y banner, Open to Work, versión en inglés, plan de 2 semanas y OCC/Computrabajo/Indeed.
 
+## Conectores (30 nov 2026)
+- **LinkedIn Hiring Pro:** solo sirve para publicar ofertas de empleo como empresa. **No lee ni edita perfiles personales.**
+- **Indeed:** solo lectura (leer el CV y buscar vacantes). Se usó para auditar el CV de Indeed: inglés aparece como "nativo" (error), las aptitudes están en frases largas, los puestos preferidos no incluyen ventas y Extreme Gym aparece desde enero de 2025.
+- **Remote Control:** la PC DESKTOP-M5QC423 tiene la carpeta "proyectos", pero no está disponible para la nube (probablemente la app está desactualizada o la carpeta está en una ubicación no permitida).
+- **Claude en Chrome:** instalado en la PC, pero no conecta con la sesión en la nube; se usa desde el panel lateral de Chrome.
+
 ## Pendientes
 - [ ] Confirmar los datos de Déjate Ver y las fechas de Extreme Gym y ADEMEBA
 - [ ] Sustituir los `[X]` por números reales
